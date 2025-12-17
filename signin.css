@@ -1,0 +1,118 @@
+/* RESET */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto Condensed", sans-serif;
+}
+
+/* COLOR VARIABLES (same as Foodie) */
+:root{
+    --lead: #212121;
+    --gold-finger: #F2BD12;
+    --eye-ball: #FFFDF7;
+    --pure-white: #FFF;
+}
+
+/* BODY */
+body{
+    min-height: 100vh;
+    background: linear-gradient(135deg, #fff7db, #fff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* CONTAINER */
+.signin-container{
+    width: 100%;
+    padding: 1rem;
+}
+
+/* CARD */
+.signin-card{
+    max-width: 420px;
+    background: var(--pure-white);
+    padding: 3rem 2.5rem;
+    margin: auto;
+    border-radius: 2rem;
+    box-shadow: 0 20px 40px rgba(0,0,0,.1);
+    text-align: center;
+}
+
+/* HEADINGS */
+.signin-card h2{
+    color: var(--lead);
+    font-size: 2rem;
+}
+
+.subtitle{
+    color: #777;
+    margin-top: .5rem;
+}
+
+/* INPUTS */
+.input-group{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 1.5rem;
+    padding: .9rem 1rem;
+    border-radius: 1rem;
+    border: 1px solid #ddd;
+}
+
+.input-group i{
+    color: #999;
+}
+
+.input-group input{
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 1rem;
+}
+
+/* OPTIONS */
+.options{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 1rem;
+    font-size: .9rem;
+}
+
+.options a{
+    text-decoration: none;
+    color: var(--gold-finger);
+}
+
+/* BUTTON */
+.btn{
+    margin-top: 2rem;
+    width: 100%;
+    padding: 1rem;
+    border: none;
+    border-radius: 1rem;
+    background: var(--gold-finger);
+    font-size: 1.1rem;
+    color: var(--pure-white);
+    cursor: pointer;
+    transition: .3s;
+}
+
+.btn:hover{
+    background: var(--lead);
+}
+
+/* SIGNUP TEXT */
+.signup-text{
+    margin-top: 1.5rem;
+    font-size: .95rem;
+}
+
+.signup-text a{
+    color: var(--gold-finger);
+    text-decoration: none;
+    font-weight: 600;
+}
